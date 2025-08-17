@@ -1,0 +1,67 @@
+
+/* Developers credit */
+.dev-card {
+  background: linear-gradient(145deg, #fff9f0, #fff4e6);
+  border: 1px solid #f0c674;
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 500px;
+  margin: auto;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.dev-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #a0522d; /* earthy tone */
+  margin-bottom: 5px;
+}
+
+.dev-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.brand {
+  color: #d2691e; /* cultural brown-orange */
+}
+
+.dev-desc {
+  font-size: 0.95rem;
+  color: #555;
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+.dev-links {
+  margin-top: 15px;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 8px 14px;
+  margin: 5px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.btn-email {
+  background: #d2691e;
+  color: #fff;
+}
+
+.btn-email:hover {
+  background: #a0522d;
+}
+
+.btn-github {
+  background: #333;
+  color: #fff;
+}
+
+.btn-github:hover {
+  background: #000;
+}

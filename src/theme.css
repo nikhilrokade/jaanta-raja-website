@@ -1,0 +1,57 @@
+:root {
+  --primary-color: #800000;
+  --accent-color: #FFA500;
+  --bg-light: #F5F5DC;
+  --text-dark: #333333;
+  --font-marathi: 'Baloo 2', cursive;
+  --font-body: 'Mukta', sans-serif;
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, .mission h4 {
+  font-family: var(--font-marathi);
+  color: var(--primary-color);
+}
+
+.hero {
+  background-color: var(--bg-light);
+  color: var(--primary-color);
+}
+
+.mission {
+  background-color: white;
+  color: var(--primary-color);
+}
+
+.text-danger {
+  color: var(--accent-color) !important;
+}
+
+.logo-img {
+  height: 50px;
+  width: auto;
+  border-radius: 4px;
+}
+
+.site-title {
+  font-family: var(--font-marathi);
+  font-size: 1.6rem;
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+ /* mobile css logo */
+ @media (max-width: 576px) {
+  .logo-img {
+    height: 40px;
+  }
+
+  .site-title {
+    font-size: 1.2rem;
+  }
+}

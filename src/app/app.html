@@ -6,7 +6,33 @@
 <!-- * * * * * * * * * Delete the template below * * * * * * * * * -->
 <!-- * * * * * * * to get started with your project! * * * * * * * -->
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
+<router-outlet></router-outlet>
 
+<nav class="navbar navbar-expand-lg navbar-custom px-3 shadow-sm">
+  <a class="navbar-brand d-flex align-items-center" routerLink="/">
+    <img src="assets/images/jryplogo.jpg" alt="Logo" class="logo-img me-2">
+    <span class="site-title fw-bold"> जाणता राजा युवा प्रतिष्ठान (रजि.) </span>
+  </a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a class="nav-link active" routerLink="/">Home</a></li>
+      <li class="nav-item"><a class="nav-link" routerLink="/achievements">Achievements</a></li>
+      <li class="nav-item"><a class="nav-link" routerLink="/about">About</a></li>
+      <li class="nav-item"><a class="nav-link" routerLink="/contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+
+
+
+
+
+<!--
 <style>
   :host {
     --bright-blue: oklch(51.01% 0.274 263.83);
@@ -340,3 +366,4 @@
 
 
 <router-outlet />
+-->
